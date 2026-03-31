@@ -66,7 +66,7 @@ export default function DashboardPage() {
               <div className="flex items-center space-x-3">
                 <div className="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
                   <span className="text-white font-medium">
-                    {session.user?.name?.charAt(0).toUpperCase()}
+                    {session.user?.name?.charAt(0).toUpperCase() || 'U'}
                   </span>
                 </div>
                 <div className="hidden md:block">
@@ -96,7 +96,7 @@ export default function DashboardPage() {
           className="mb-8"
         >
           <h2 className="text-3xl font-bold text-white mb-2">
-            Welcome back, {session.user?.name?.split(' ')[0]}! 👋
+            Welcome back, {session.user?.name?.split(' ')[0] || 'User'}! 👋
           </h2>
           <p className="text-gray-300">Here's what's happening with your account today.</p>
         </motion.div>
